@@ -1,0 +1,11 @@
+.worktrees/
+node_modules/
+main.js
+main.js.map
+
+# Defensive: never let a locally saved WHISPER_API_TOKEN be committed.
+.env
+.env.local
+
+# Obsidian test-vault config -- plugin data.json holds the API token
+.obsidian/

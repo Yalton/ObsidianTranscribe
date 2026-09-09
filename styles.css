@@ -1,0 +1,10 @@
+.local-whisper-recording {
+  color: var(--text-error);
+  background-color: var(--background-modifier-error-hover);
+}
+
+.local-whisper-recovery-text {
+  width: 100%;
+  min-height: 12rem;
+  resize: vertical;
+}
