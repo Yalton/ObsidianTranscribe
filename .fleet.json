@@ -1,0 +1,11 @@
+{
+  "types": [],
+  "verify_command": "npm test",
+  "git_authority": {
+    "commit": "agent",
+    "push_branch": "agent",
+    "push_main": "owner",
+    "merge": "pr",
+    "default_branch": "main"
+  }
+}
